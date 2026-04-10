@@ -1,0 +1,20 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "jEzj3kWDUTZVBenloGJeD"
+uri = "file://artifacts/anime-hindi-japanese/assets/images/icon.png"
+type = "image"
+title = "anime app icon"
+
+[[generated]]
+id = "f81GarXxMlpg-_fAPoHH6"
+uri = "file://artifacts/anime-hindi-japanese/assets/images/ai-mascot.png"
+type = "image"
+title = "ai mascot fox spirit"
+
+[[generated]]
+id = "zWYKuqj1upSaS6MBXmrnR"
+uri = "file://artifacts/anime-hindi-japanese/assets/images/hero-banner.png"
+type = "image"
+title = "anime japan hero banner"
